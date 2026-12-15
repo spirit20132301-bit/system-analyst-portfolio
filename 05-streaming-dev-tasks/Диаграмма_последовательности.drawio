@@ -1,0 +1,346 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/21.2.8 Chrome/112.0.5615.165 Electron/24.2.0 Safari/537.36" pages="2">
+  <diagram name="Страница 1 (в. 1.2)" id="H7aCeyG8sYvVASl4k7kX">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-0" />
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-1" parent="xrdMGuYKWFuM0eAOcdYz-0" />
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-2" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;spacingTop=36;outlineConnect=0;fontSize=25;" value="" vertex="1">
+          <mxGeometry height="1120" width="20" x="40" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-3" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-2" style="html=1;verticalAlign=bottom;startArrow=none;startFill=0;endArrow=block;startSize=8;rounded=1;fontSize=14;entryX=0.069;entryY=-0.001;entryDx=0;entryDy=0;entryPerimeter=0;" target="xrdMGuYKWFuM0eAOcdYz-8" value="Запрос списка фильмов &lt;br&gt;и сериалов Otium &lt;br&gt;(с фильтрами и сортировкой)">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="10" y="120" as="sourcePoint" />
+            <mxPoint x="70" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-4" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fontSize=25;" value="Series Server" vertex="1">
+          <mxGeometry height="960" width="160" x="1040" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-5" parent="xrdMGuYKWFuM0eAOcdYz-4" style="html=1;points=[];perimeter=orthogonalPerimeter;fontFamily=Helvetica;fontSize=25;fontColor=default;align=center;strokeColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="75" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-6" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" source="xrdMGuYKWFuM0eAOcdYz-8" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=block;startSize=8;rounded=1;fontSize=14;startFill=0;spacing=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" target="xrdMGuYKWFuM0eAOcdYz-16" value="&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;GET {{WebServer}}&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;/&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span data-text=&quot;true&quot;&gt;content/list&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span data-text=&quot;true&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(61, 26, 234), rgb(237, 237, 237));&quot;&gt;(с параметрами)&lt;/font&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.0417" y="15" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="245" y="4800" as="sourcePoint" />
+            <mxPoint x="470" y="4860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-7" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fontSize=25;" value="UI: Otium" vertex="1">
+          <mxGeometry height="1120" width="205" x="235" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-8" parent="xrdMGuYKWFuM0eAOcdYz-7" style="html=1;points=[];perimeter=orthogonalPerimeter;fontFamily=Helvetica;fontSize=25;fontColor=default;align=center;strokeColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="920" width="10" x="97.5" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-9" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fontSize=25;" value="Films Server" vertex="1">
+          <mxGeometry height="960" width="240" x="730" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-10" parent="xrdMGuYKWFuM0eAOcdYz-9" style="html=1;points=[];perimeter=orthogonalPerimeter;fontFamily=Helvetica;fontSize=25;fontColor=default;align=center;strokeColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="115" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-12" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" source="xrdMGuYKWFuM0eAOcdYz-10" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;fontSize=25;startFill=0;endFill=0;dashed=1;exitX=0.186;exitY=0.996;exitDx=0;exitDy=0;exitPerimeter=0;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;список всех фильмов&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="950" y="5670" as="sourcePoint" />
+            <mxPoint x="565" y="5009.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-13" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;startFill=0;endFill=0;dashed=1;entryX=1.037;entryY=0.942;entryDx=0;entryDy=0;entryPerimeter=0;" target="xrdMGuYKWFuM0eAOcdYz-8" value="список фильмов и сериалов&amp;nbsp;&lt;br&gt;(с учетом фильтров и сортировки)">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="555" y="5705.96" as="sourcePoint" />
+            <mxPoint x="313.47" y="5705.96" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-15" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Web Server&lt;/font&gt;" vertex="1">
+          <mxGeometry height="1120" width="150" x="485" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-16" parent="xrdMGuYKWFuM0eAOcdYz-15" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="900" width="10" x="70" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-17" parent="xrdMGuYKWFuM0eAOcdYz-15" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="75" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-18" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-15" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;fontColor=#3333FF;" value="1 объединить данные">
+          <mxGeometry relative="1" x="0.1529" y="5" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="110" y="741" />
+            </Array>
+            <mxPoint x="80" y="711" as="sourcePoint" />
+            <mxPoint x="85" y="741" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qzrPpBhSLCubcttTp-RY-1" parent="xrdMGuYKWFuM0eAOcdYz-15" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="75" y="822" as="geometry" />
+        </mxCell>
+        <mxCell id="qzrPpBhSLCubcttTp-RY-2" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-15" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;fontColor=#3333FF;" target="qzrPpBhSLCubcttTp-RY-1" value="&lt;div&gt;отсортировать объединенный список&amp;nbsp;&lt;/div&gt;&lt;div&gt;по criticsRating (по убыванию или возрастанию)&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="832" />
+            </Array>
+            <mxPoint x="80" y="802" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qzrPpBhSLCubcttTp-RY-6" parent="xrdMGuYKWFuM0eAOcdYz-15" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="75" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="qzrPpBhSLCubcttTp-RY-7" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-15" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;fontColor=#3333FF;" target="qzrPpBhSLCubcttTp-RY-6" value="&lt;div&gt;проверить: элементы без рейтинга&amp;nbsp;&lt;/div&gt;&lt;div&gt;и поместить в конец списка&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="910" />
+            </Array>
+            <mxPoint x="80" y="880" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-19" parent="xrdMGuYKWFuM0eAOcdYz-1" style="text;align=center;fontStyle=0;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="&lt;font style=&quot;color: light-dark(rgb(48, 82, 253), rgb(237, 237, 237));&quot;&gt;[без contentType и genreType]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="26" width="80" x="670" y="4894" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-20" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=block;startSize=8;rounded=1;fontSize=25;entryX=0.084;entryY=0.01;entryDx=0;entryDy=0;entryPerimeter=0;startFill=0;" target="xrdMGuYKWFuM0eAOcdYz-10" value="&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;GET {{FilmsServer}}&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;/films&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span style=&quot;&quot; data-text=&quot;true&quot;&gt;/list&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="565" y="4960.5" as="sourcePoint" />
+            <mxPoint x="815" y="4990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-21" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=block;startSize=8;rounded=1;fontSize=25;entryX=0.003;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;startFill=0;align=right;" value="&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;GET {{SeriesServer}}&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;/series&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span style=&quot;&quot; data-text=&quot;true&quot;&gt;/list&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.8687" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="567.3" y="5060" as="sourcePoint" />
+            <mxPoint x="1116.0300000000002" y="5060" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-22" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" source="xrdMGuYKWFuM0eAOcdYz-5" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;fontSize=25;startFill=0;endFill=0;dashed=1;exitX=0.031;exitY=0.993;exitDx=0;exitDy=0;exitPerimeter=0;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;список всех сериалов&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1088.08" y="5111.24" as="sourcePoint" />
+            <mxPoint x="565" y="5109.65" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-23" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=umlFrame;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;color: light-dark(rgb(46, 105, 245), rgb(237, 237, 237));&quot;&gt;par&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="680" x="460" y="4920" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-24" parent="xrdMGuYKWFuM0eAOcdYz-1" style="html=1;points=[];perimeter=orthogonalPerimeter;fontFamily=Helvetica;fontSize=25;fontColor=default;align=center;strokeColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="1115" y="5316" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-25" parent="xrdMGuYKWFuM0eAOcdYz-1" style="html=1;points=[];perimeter=orthogonalPerimeter;fontFamily=Helvetica;fontSize=25;fontColor=default;align=center;strokeColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="845" y="5216" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-26" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" source="xrdMGuYKWFuM0eAOcdYz-25" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;fontSize=14;startFill=0;endFill=0;dashed=1;exitX=0.072;exitY=0.992;exitDx=0;exitDy=0;exitPerimeter=0;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot; style=&quot;color: rgb(51, 51, 255);&quot;&gt;список отфильтрованных&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot; style=&quot;color: rgb(51, 51, 255);&quot;&gt;&amp;nbsp;по жанру фильмов&lt;/font&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="950" y="5926" as="sourcePoint" />
+            <mxPoint x="565" y="5265.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-27" parent="xrdMGuYKWFuM0eAOcdYz-1" style="text;align=center;fontStyle=0;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="&lt;font style=&quot;color: light-dark(rgb(48, 82, 253), rgb(237, 237, 237));&quot;&gt;[c contentType и genreType]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="26" width="80" x="670" y="5140" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-28" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" source="xrdMGuYKWFuM0eAOcdYz-16" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=block;startSize=8;rounded=1;fontSize=25;entryX=-0.065;entryY=0.011;entryDx=0;entryDy=0;entryPerimeter=0;startFill=0;" target="xrdMGuYKWFuM0eAOcdYz-25" value="&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;GET {{FilmsServer}}&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;/films&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span style=&quot;&quot; data-text=&quot;true&quot;&gt;/list&lt;font style=&quot;color: light-dark(rgb(31, 38, 229), rgb(237, 237, 237));&quot;&gt;?genre&lt;/font&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="565" y="5216.5" as="sourcePoint" />
+            <mxPoint x="815" y="5246" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-29" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" source="xrdMGuYKWFuM0eAOcdYz-16" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=block;startSize=8;rounded=1;fontSize=25;entryX=0.014;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;startFill=0;align=right;" target="xrdMGuYKWFuM0eAOcdYz-24" value="&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;GET {{SeriesServer}}&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;/series&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span style=&quot;&quot; data-text=&quot;true&quot;&gt;/list&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; font-size: 14px; text-align: left;&quot;&gt;&lt;font style=&quot;color: rgb(51, 51, 255);&quot;&gt;?genre&lt;/font&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.8687" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="567.3" y="5316" as="sourcePoint" />
+            <mxPoint x="1116.0300000000002" y="5316" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-30" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" source="xrdMGuYKWFuM0eAOcdYz-24" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;fontSize=14;startFill=0;endFill=0;dashed=1;exitX=-0.002;exitY=0.996;exitDx=0;exitDy=0;exitPerimeter=0;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;color: rgb(51, 51, 255);&quot;&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;span&gt;список&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, system-ui, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot;&gt;отфильтрованных&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;color: rgb(51, 51, 255);&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, system-ui, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot;&gt;по жанру&amp;nbsp;&lt;/span&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;span&gt;сериалов&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1088.08" y="5367.24" as="sourcePoint" />
+            <mxPoint x="565" y="5365.65" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-31" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;autosizeText=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;fontSize=12;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;pointerEvents=1;spacingLeft=4;" value="Примечание:&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));&quot;&gt;1 Предлагаем перенести фильтрацию по жанру на&amp;nbsp;Films Server и Series Server, чтобы при наличии жанра в запросе не передавать в Web Server все фильтры и сериала, а далее фильтровать. Целесообразнее отфильтровать в каждом сервисе по отдельности и передать только то, что нужно пользователю&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="40" y="5870" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-32" edge="1" parent="xrdMGuYKWFuM0eAOcdYz-1" source="xrdMGuYKWFuM0eAOcdYz-8" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;startFill=0;endFill=0;dashed=1;exitX=0.062;exitY=0.974;exitDx=0;exitDy=0;exitPerimeter=0;" target="xrdMGuYKWFuM0eAOcdYz-2" value="список фильмов и сериалов &#xa;(с учетом фильтров и сортировки)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="300" y="5538" as="sourcePoint" />
+            <mxPoint x="50" y="5538" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-11" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=umlFrame;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;color: light-dark(rgb(46, 105, 245), rgb(237, 237, 237));&quot;&gt;alt&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="680" x="460" y="5160" as="geometry" />
+        </mxCell>
+        <mxCell id="xrdMGuYKWFuM0eAOcdYz-14" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="alt" vertex="1">
+          <mxGeometry height="540" width="710" x="450" y="4880" as="geometry" />
+        </mxCell>
+        <mxCell id="qzrPpBhSLCubcttTp-RY-0" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;fontColor=#3333FF;" value="opt" vertex="1">
+          <mxGeometry height="168" width="395" x="450" y="5502" as="geometry" />
+        </mxCell>
+        <mxCell id="qzrPpBhSLCubcttTp-RY-3" parent="xrdMGuYKWFuM0eAOcdYz-1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;autosizeText=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;fontSize=16;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;pointerEvents=1;spacingLeft=4;" value="Примечание:&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;div&gt;1 contentType = film → только Films Server&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));&quot;&gt;2 contentType = serie → только Series Server&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));&quot;&gt;3 contentType не указан → оба сервиса&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="340" y="5870" as="geometry" />
+        </mxCell>
+        <mxCell id="qzrPpBhSLCubcttTp-RY-4" parent="xrdMGuYKWFuM0eAOcdYz-1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontColor=#3333FF;" value="&lt;span style=&quot;font-size: 14px; font-weight: 400; text-align: left; white-space: normal;&quot;&gt;[contentType = film]&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="80" x="470" y="5228" as="geometry" />
+        </mxCell>
+        <mxCell id="qzrPpBhSLCubcttTp-RY-5" parent="xrdMGuYKWFuM0eAOcdYz-1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontColor=#3333FF;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 14px; font-weight: 400; text-wrap-mode: wrap;&quot;&gt;[contentType = serie]&lt;/span&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="80" x="470" y="5330" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="7ac91c9_CYBIp-0gwyT7" name="Страница 1">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g7hA280cSHpAfKu-B-t--3" parent="1" style="shape=umlLifeline;participant=umlActor;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;verticalAlign=top;spacingTop=36;outlineConnect=0;fontSize=25;" value="" vertex="1">
+          <mxGeometry height="860" width="20" x="40" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="g7hA280cSHpAfKu-B-t--4" edge="1" parent="g7hA280cSHpAfKu-B-t--3" style="html=1;verticalAlign=bottom;startArrow=none;startFill=0;endArrow=block;startSize=8;rounded=1;fontSize=14;entryX=0.069;entryY=-0.001;entryDx=0;entryDy=0;entryPerimeter=0;" target="g7hA280cSHpAfKu-B-t--19" value="Запрос списка фильмов &lt;br&gt;и сериалов Otium &lt;br&gt;(с фильтрами и сортировкой)">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="10" y="120" as="sourcePoint" />
+            <mxPoint x="70" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g7hA280cSHpAfKu-B-t--9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fontSize=25;" value="Series Server" vertex="1">
+          <mxGeometry height="860" width="160" x="1040" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="8ls1gTeXbY_8odH4ZYZD-5" parent="g7hA280cSHpAfKu-B-t--9" style="html=1;points=[];perimeter=orthogonalPerimeter;fontFamily=Helvetica;fontSize=25;fontColor=default;align=center;strokeColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="75" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="g7hA280cSHpAfKu-B-t--13" edge="1" parent="1" source="g7hA280cSHpAfKu-B-t--19" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=block;startSize=8;rounded=1;fontSize=14;startFill=0;spacing=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" target="lwb2INBXoJhqrBaqdwsq-3" value="&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;GET {{WebServer}}&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;/&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span data-text=&quot;true&quot;&gt;content/list&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span data-text=&quot;true&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(61, 26, 234), rgb(237, 237, 237));&quot;&gt;(с параметрами)&lt;/font&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.0417" y="15" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="245" y="4800" as="sourcePoint" />
+            <mxPoint x="470" y="4860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g7hA280cSHpAfKu-B-t--18" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fontSize=25;" value="UI: Otium" vertex="1">
+          <mxGeometry height="860" width="150" x="235" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="g7hA280cSHpAfKu-B-t--19" parent="g7hA280cSHpAfKu-B-t--18" style="html=1;points=[];perimeter=orthogonalPerimeter;fontFamily=Helvetica;fontSize=25;fontColor=default;align=center;strokeColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="700" width="10" x="70" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="g7hA280cSHpAfKu-B-t--42" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fontSize=25;" value="Films Server" vertex="1">
+          <mxGeometry height="910" width="375" x="760" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="8ls1gTeXbY_8odH4ZYZD-2" parent="g7hA280cSHpAfKu-B-t--42" style="html=1;points=[];perimeter=orthogonalPerimeter;fontFamily=Helvetica;fontSize=25;fontColor=default;align=center;strokeColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="75" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-24" parent="g7hA280cSHpAfKu-B-t--42" style="shape=umlFrame;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;color: light-dark(rgb(46, 105, 245), rgb(237, 237, 237));&quot;&gt;alt&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="650" x="-275" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="8ls1gTeXbY_8odH4ZYZD-3" edge="1" parent="1" source="8ls1gTeXbY_8odH4ZYZD-2" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;fontSize=25;startFill=0;endFill=0;dashed=1;exitX=0.186;exitY=0.996;exitDx=0;exitDy=0;exitPerimeter=0;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;список всех фильмов&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="950" y="5670" as="sourcePoint" />
+            <mxPoint x="565" y="5009.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8ls1gTeXbY_8odH4ZYZD-9" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;startFill=0;endFill=0;dashed=1;entryX=0.847;entryY=0.854;entryDx=0;entryDy=0;entryPerimeter=0;" value="список фильмов и сериалов&amp;nbsp;&lt;br&gt;(с учетом фильтров и сортировки)">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="555" y="5499.96" as="sourcePoint" />
+            <mxPoint x="313.47" y="5499.96" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="alt" vertex="1">
+          <mxGeometry height="540" width="675" x="485" y="4880" as="geometry" />
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;Web Server&lt;/font&gt;" vertex="1">
+          <mxGeometry height="860" width="150" x="485" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-3" parent="lwb2INBXoJhqrBaqdwsq-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="680" width="10" x="70" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-28" parent="lwb2INBXoJhqrBaqdwsq-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="75" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-29" edge="1" parent="lwb2INBXoJhqrBaqdwsq-2" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;fontColor=#3333FF;" value="1 обработать данные&lt;br&gt;2 объединить данные&lt;br&gt;3 отсортировать объединенный список&amp;nbsp;&lt;div&gt;по criticsRating (по убыванию или возрастанию)&lt;div&gt;4 проверить: элементы без рейтинга&amp;nbsp;&lt;/div&gt;&lt;div&gt;и поместить в конец списка&lt;/div&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="1" y="49" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="110" y="741" />
+            </Array>
+            <mxPoint x="80" y="711" as="sourcePoint" />
+            <mxPoint x="85" y="741" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-4" parent="1" style="text;align=center;fontStyle=0;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="&lt;font style=&quot;color: light-dark(rgb(48, 82, 253), rgb(237, 237, 237));&quot;&gt;[без contentType и genreType]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="26" width="80" x="670" y="4894" as="geometry" />
+        </mxCell>
+        <mxCell id="8ls1gTeXbY_8odH4ZYZD-1" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=block;startSize=8;rounded=1;fontSize=25;entryX=0.084;entryY=0.01;entryDx=0;entryDy=0;entryPerimeter=0;startFill=0;" target="8ls1gTeXbY_8odH4ZYZD-2" value="&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;GET {{FilmsServer}}&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;/films&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span style=&quot;&quot; data-text=&quot;true&quot;&gt;/list&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="565" y="4960.5" as="sourcePoint" />
+            <mxPoint x="815" y="4990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8ls1gTeXbY_8odH4ZYZD-4" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=block;startSize=8;rounded=1;fontSize=25;entryX=0.003;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;startFill=0;align=right;" value="&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;GET {{SeriesServer}}&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;/series&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span style=&quot;&quot; data-text=&quot;true&quot;&gt;/list&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.8687" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="567.3" y="5060" as="sourcePoint" />
+            <mxPoint x="1116.0300000000002" y="5060" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8ls1gTeXbY_8odH4ZYZD-6" edge="1" parent="1" source="8ls1gTeXbY_8odH4ZYZD-5" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;fontSize=25;startFill=0;endFill=0;dashed=1;exitX=0.031;exitY=0.993;exitDx=0;exitDy=0;exitPerimeter=0;" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;список всех сериалов&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1088.08" y="5111.24" as="sourcePoint" />
+            <mxPoint x="565" y="5109.65" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g7hA280cSHpAfKu-B-t--48" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;color: light-dark(rgb(46, 105, 245), rgb(237, 237, 237));&quot;&gt;par&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="650" x="490" y="4920" as="geometry" />
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-17" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fontFamily=Helvetica;fontSize=25;fontColor=default;align=center;strokeColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="1115" y="5316" as="geometry" />
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-18" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fontFamily=Helvetica;fontSize=25;fontColor=default;align=center;strokeColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="835" y="5216" as="geometry" />
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-19" edge="1" parent="1" source="lwb2INBXoJhqrBaqdwsq-18" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;fontSize=14;startFill=0;endFill=0;dashed=1;exitX=0.072;exitY=0.992;exitDx=0;exitDy=0;exitPerimeter=0;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot; style=&quot;color: rgb(51, 51, 255);&quot;&gt;список отфильтрованных&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot; style=&quot;color: rgb(51, 51, 255);&quot;&gt;&amp;nbsp;по жанру фильмов&lt;/font&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="950" y="5926" as="sourcePoint" />
+            <mxPoint x="565" y="5265.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-20" parent="1" style="text;align=center;fontStyle=0;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="&lt;font style=&quot;color: light-dark(rgb(48, 82, 253), rgb(237, 237, 237));&quot;&gt;[c contentType и genreType]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="26" width="80" x="670" y="5150" as="geometry" />
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-21" edge="1" parent="1" source="lwb2INBXoJhqrBaqdwsq-3" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=block;startSize=8;rounded=1;fontSize=25;entryX=-0.065;entryY=0.011;entryDx=0;entryDy=0;entryPerimeter=0;startFill=0;" target="lwb2INBXoJhqrBaqdwsq-18" value="&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;GET {{FilmsServer}}&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;/films&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; text-align: left;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span style=&quot;&quot; data-text=&quot;true&quot;&gt;/list&lt;font style=&quot;color: light-dark(rgb(31, 38, 229), rgb(237, 237, 237));&quot;&gt;&amp;amp;genre&lt;/font&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="565" y="5216.5" as="sourcePoint" />
+            <mxPoint x="815" y="5246" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-22" edge="1" parent="1" source="lwb2INBXoJhqrBaqdwsq-3" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=block;startSize=8;rounded=1;fontSize=25;entryX=0.014;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;startFill=0;align=right;" target="lwb2INBXoJhqrBaqdwsq-17" value="&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;GET {{SeriesServer}}&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-testid=&quot;resolvedVariable&quot; spellcheck=&quot;false&quot; class=&quot;resolvedVariable&quot;&gt;/series&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot; data-offset-key=&quot;a3p1t-1-0&quot;&gt;&lt;span style=&quot;&quot; data-text=&quot;true&quot;&gt;/list&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, &amp;quot;system-ui&amp;quot;, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif; font-size: 14px; text-align: left;&quot;&gt;&lt;font style=&quot;color: rgb(51, 51, 255);&quot;&gt;&amp;amp;genre&lt;/font&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="0.8687" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="567.3" y="5316" as="sourcePoint" />
+            <mxPoint x="1116.0300000000002" y="5316" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-23" edge="1" parent="1" source="lwb2INBXoJhqrBaqdwsq-17" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;fontSize=14;startFill=0;endFill=0;dashed=1;exitX=-0.002;exitY=0.996;exitDx=0;exitDy=0;exitPerimeter=0;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;color: rgb(51, 51, 255);&quot;&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;span&gt;список&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, system-ui, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot;&gt;отфильтрованных&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;font style=&quot;color: rgb(51, 51, 255);&quot;&gt;&lt;span style=&quot;font-family: Inter, system-ui, -apple-system, system-ui, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, Helvetica, Arial, sans-serif;&quot;&gt;по жанру&amp;nbsp;&lt;/span&gt;&lt;font face=&quot;Inter, system-ui, -apple-system, system-ui, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica, Arial, sans-serif&quot;&gt;&lt;span&gt;сериалов&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1088.08" y="5367.24" as="sourcePoint" />
+            <mxPoint x="565" y="5365.65" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lwb2INBXoJhqrBaqdwsq-37" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;autosizeText=1;fontColor=#000000;darkOpacity=0.05;fillColor=#FFF9B2;strokeColor=none;fillStyle=solid;fontSize=12;direction=west;gradientDirection=north;gradientColor=#FFF2A1;shadow=1;size=20;pointerEvents=1;spacingLeft=4;" value="Примечание:&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));&quot;&gt;1 Предлагаем перенести фильтрацию по жанру на&amp;nbsp;Films Server и Series Server, чтобы при наличии жанра в запросе не передавать в Web Server все фильтры и сериала, а далее фильтровать. Целесообразнее отфильтровать в каждом сервисе по отдельности и передать только то, что нужно пользователю&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="50" y="5610" as="geometry" />
+        </mxCell>
+        <mxCell id="8ls1gTeXbY_8odH4ZYZD-10" edge="1" parent="1" source="g7hA280cSHpAfKu-B-t--19" style="html=1;verticalAlign=bottom;startArrow=none;endArrow=open;startSize=8;rounded=1;startFill=0;endFill=0;dashed=1;exitX=0.062;exitY=0.974;exitDx=0;exitDy=0;exitPerimeter=0;" target="g7hA280cSHpAfKu-B-t--3" value="список фильмов и сериалов &#xa;(с учетом фильтров и сортировки)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="300" y="5538" as="sourcePoint" />
+            <mxPoint x="50" y="5538" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,90 @@
+openapi: 3.0.0
+info:
+  title: API сервиса Lucky Insurance
+  description: |
+    Коллекция запросов API сервиса. Сервис предоставляет информацию о страховках для животных.
+  version: 1.0.1
+  contact:
+    name: Lucky Insurance API
+    url: https://lucky.com/info
+    email: lucky-insurance@lucky.com
+  termsOfService: https://lucky.com/terms
+  license:
+    name: license 1.0.1 Lucky
+    url: https://lucky.com/license
+servers:
+  - url: https://4453f729-1913-49be-9dcc-b7a316afa17f.mock.pstmn.io
+    description: Mock server for Lucky Insurance API
+tags:
+  - name: Insurance
+    description: Операции для получения информации о страховках
+paths:
+  /insurance/products:
+    get:
+      tags:
+        - Insurance
+      summary: Получить список всех страховок
+      description: Возвращает список всех доступных страховых продуктов для животных без параметров фильтрации.
+      operationId: getInsuranceProducts
+      responses:
+        '200':
+          description: Успешный ответ. Возвращается общее описание услуги и список страховок.
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - serviceDescription
+                  - products
+                properties:
+                  serviceDescription:
+                    type: string
+                    description: Общее описание услуги страхования, отображаемое над переключателем видов питомцев.
+                    example: Помощь ветеринара 24/7, Онлайн-консультации, Большой выбор ветклиник
+                  products:
+                    type: array
+                    description: Список страховых продуктов для разных видов питомцев.
+                    items:
+                      $ref: '#/components/schemas/InsuranceProduct'
+        '400':
+          description: Неверный запрос. В текущей версии параметры отсутствуют.
+        '401':
+          description: Пользователь не авторизован. Требуется действующий токен.
+        '500':
+          description: Внутренняя ошибка сервера. Повторите попытку позже.
+components:
+  schemas:
+    InsuranceProduct:
+      type: object
+      required:
+        - petType
+        - displayName
+        - price
+        - currency
+        - period
+        - description
+      properties:
+        petType:
+          type: string
+          description: Технический идентификатор вида питомца (используется для переключения в интерфейсе).
+          example: cat
+        displayName:
+          type: string
+          description: Отображаемое название вида питомца для кнопок переключателя.
+          example: Кот
+        price:
+          type: integer
+          description: Стоимость страховки в указанной валюте.
+          example: 35000
+        currency:
+          type: string
+          description: Валюта стоимости страховки.
+          example: RUB
+        period:
+          type: string
+          description: Период, на который действует страховка.
+          example: год
+        description:
+          type: string
+          description: Подробное описание страховки, включая условия и преимущества для конкретного вида питомца.
+          example: Круглосуточные консультации ветеринарного врача по телефону, в чате или по видеосвязи. Включена ежегодная вакцинация от бешенства.

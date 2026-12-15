@@ -1,0 +1,388 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="jINd9cu-pK-aS4MmXf6_">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GT79hvfCqutH43PENgLY-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="VK API" vertex="1">
+          <mxGeometry height="1920" width="100" x="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-4" parent="GT79hvfCqutH43PENgLY-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="130" width="10" x="43" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-42" parent="GT79hvfCqutH43PENgLY-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="43" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-6" parent="GT79hvfCqutH43PENgLY-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="130" width="10" x="43" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-30" parent="GT79hvfCqutH43PENgLY-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="43" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="1910" width="20" x="40" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-5" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-3" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-4" value="1. Отправляет стартовое сообщение">
+          <mxGeometry relative="1" x="0.0211" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="237.5" y="125" />
+            </Array>
+            <mxPoint x="170" y="125" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Клиент VK" vertex="1">
+          <mxGeometry height="30" width="70" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Webhook" vertex="1">
+          <mxGeometry height="1920" width="100" x="560" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-23" parent="GT79hvfCqutH43PENgLY-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="140" width="10" x="45" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-12" parent="GT79hvfCqutH43PENgLY-12" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="120" width="10" x="45" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-13" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Ядро" vertex="1">
+          <mxGeometry height="1920" width="100" x="880" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-26" parent="GT79hvfCqutH43PENgLY-13" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="420" width="10" x="45" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-15" parent="GT79hvfCqutH43PENgLY-13" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="430" width="10" x="45" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-48" parent="GT79hvfCqutH43PENgLY-13" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="270" width="10" x="45" y="1610" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-30" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;dashed=1;entryX=0.983;entryY=0.997;entryDx=0;entryDy=0;entryPerimeter=0;" target="T2GGL6Up0V2PT8jRDjN1-1">
+          <mxGeometry relative="1" x="-0.3089" as="geometry">
+            <Array as="points">
+              <mxPoint x="1231" y="87.5" />
+              <mxPoint x="1231" y="904.3" />
+              <mxPoint x="1230" y="904.3" />
+              <mxPoint x="1230" y="1720" />
+            </Array>
+            <mxPoint x="1251" y="87.46" as="sourcePoint" />
+            <mxPoint x="1236" y="1719.9996437872023" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-15" parent="1" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;" value="БД" vertex="1">
+          <mxGeometry height="80" width="60" x="1200" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-24" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-4" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-23" value="&lt;div&gt;2. POST /callback (событие: message_new)&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.0068" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="567.5" y="155.00000000000023" />
+            </Array>
+            <mxPoint x="530" y="155" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-25" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-23" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-4" value="3. HTTP 200 OK (подтверждение приема)">
+          <mxGeometry relative="1" x="-0.0068" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="459" y="240" />
+            </Array>
+            <mxPoint x="530" y="225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-27" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-23" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-26" value="4. Передача payload(peer_id, text)">
+          <mxGeometry relative="1" x="-0.0161" as="geometry">
+            <Array as="points">
+              <mxPoint x="767.25" y="265.000000000001" />
+            </Array>
+            <mxPoint x="690" y="290" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-31" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="1225" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-32" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-26" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-31" value="5. Проверка существования пользователя (peer_id)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1192.4999999999998" y="274.999999999999" />
+            </Array>
+            <mxPoint x="1160" y="275" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-33" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-31" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-26" value="6. Пользователь не найден">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1192.4999999999998" y="345.00000000000114" />
+            </Array>
+            <mxPoint x="1160" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-36" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="1225" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-37" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-26" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-36" value="&lt;font&gt;7.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;Создание тех. записи профиля (только peer_id) и нового диалога&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1190" y="454.99999999999886" />
+            </Array>
+            <mxPoint x="1155" y="455" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-38" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-36" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-26" value="8.&amp;nbsp;OK">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1190" y="525.0000000000014" />
+            </Array>
+            <mxPoint x="1155" y="525" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-43" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-26" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-42" value="9. POST /method/messages.send(peer_id, текст приветствия, keyboard, random_id)">
+          <mxGeometry relative="1" x="0.0294" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="348" y="565.0000000000002" />
+            </Array>
+            <mxPoint x="383" y="565" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-44" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-42" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=-5;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-26" value="10.&amp;nbsp;JSON (message_id)">
+          <mxGeometry relative="1" x="-0.5196" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="348" y="634.9999999999998" />
+            </Array>
+            <mxPoint x="383" y="635" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GT79hvfCqutH43PENgLY-48" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;" target="GT79hvfCqutH43PENgLY-3" value="11. Отображение сообщения и кнопок выбора трека">
+          <mxGeometry relative="1" x="0.4531" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="310" y="675" />
+            </Array>
+            <mxPoint x="80" y="675" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="alt" vertex="1">
+          <mxGeometry height="1220" width="1230" x="20" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-7" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-3" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-6" value="12. Нажатие кнопки &quot;Даю согласие&quot;">
+          <mxGeometry relative="1" x="0.0468" y="5" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="171.5" y="825" />
+            </Array>
+            <mxPoint x="213" y="825" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-13" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-6" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-12" value="&lt;font&gt;13.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;POST /callback (payload с согласием)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="572.4999999999999" y="854.9999999999998" />
+            </Array>
+            <mxPoint x="540" y="855" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-14" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-12" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-6" value="&lt;font&gt;14.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;HTTP 200 OK&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.0068" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="459" y="900" />
+            </Array>
+            <mxPoint x="540" y="875" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-16" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-12" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-15" value="15. Передача события и согласия">
+          <mxGeometry relative="1" x="0.0645" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="890.0000000000002" y="945" />
+            </Array>
+            <mxPoint x="855" y="945" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-18" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="1225" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-19" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-15" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-18" value="16. Фиксация согласия в БД&amp;nbsp;">
+          <mxGeometry relative="1" x="0.069" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1190" y="974.9999999999989" />
+            </Array>
+            <mxPoint x="1155" y="975" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-20" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-18" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-15" value="17. ОК">
+          <mxGeometry relative="1" x="-0.069" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1190" y="1045.0000000000011" />
+            </Array>
+            <mxPoint x="1155" y="1045" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-24" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="303" y="1089" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-25" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-15" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-24" value="&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;&lt;font&gt;18. GET /method/users.get(user_id)&lt;/font&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="348" y="1093.9999999999995" />
+            </Array>
+            <mxPoint x="383" y="1094" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-26" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-24" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=-5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-15" value="&lt;font&gt;19.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;JSON (Имя, Фамилия)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.0294" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="348" y="1164.000000000001" />
+            </Array>
+            <mxPoint x="383" y="1164" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-27" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="1225" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-28" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-15" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-27" value="&lt;font&gt;20.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;Обновление профиля (добавление ФИО)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="0.069" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1190" y="1244.999999999999" />
+            </Array>
+            <mxPoint x="1155" y="1245" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-29" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-27" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-15" value="&lt;font&gt;21.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;OK&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.069" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1190" y="1315.0000000000007" />
+            </Array>
+            <mxPoint x="1155" y="1315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-31" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-15" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-30" value="&lt;font&gt;22.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;POST /method/messages.send(...)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="0.0294" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="348" y="1345" />
+            </Array>
+            <mxPoint x="383" y="1345" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-34" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-30" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GT79hvfCqutH43PENgLY-3" value="&lt;font&gt;23. Запрос должности или темы&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.0213" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="176.5" y="1395" />
+            </Array>
+            <mxPoint x="120" y="1395" as="sourcePoint" />
+            <mxPoint x="50" y="1395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-family: sans-serif; font-size: 11px; font-weight: 700; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;Рабочий/Неанонимный трек (+согласие на ПД)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="270" x="90" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-40" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.701;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.697;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="20" y="1443.8800000000003" as="sourcePoint" />
+            <mxPoint x="1251.23" y="1440.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-family: sans-serif; font-size: 11px; font-weight: 700; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;Психологический трек (Анонимный режим)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="30" y="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-42" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="110" width="10" x="303" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-43" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-3" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-42" value="&lt;font&gt;24. Нажатие кнопки &quot;Анонимный режим&quot;&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.029" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="268.0000000000001" y="1505" />
+            </Array>
+            <mxPoint x="233" y="1505" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-45" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="130" width="10" x="600" y="1530" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-46" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-42" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-45" value="&lt;font&gt;25.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;POST /callback (payload анонимного режима)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="0.0941" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="454.75" y="1535" />
+            </Array>
+            <mxPoint x="520" y="1535" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-47" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-45" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-42" value="&lt;font&gt;26.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;HTTP 200 OK&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="456.5" y="1610" />
+            </Array>
+            <mxPoint x="520" y="1605" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-49" edge="1" parent="1" source="GT79hvfCqutH43PENgLY-12" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-48" value="&lt;font&gt;27.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;Передача события&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="885" y="1655" />
+            </Array>
+            <mxPoint x="845" y="1595" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-51" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="1225" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-52" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-48" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-51" value="&lt;font&gt;28.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;Фиксация анонимного режима&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="0.069" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1185" y="1705" />
+            </Array>
+            <mxPoint x="1145" y="1705" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-53" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-51" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-48" value="&lt;font&gt;29.&amp;nbsp;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;OK&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="-0.069" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1185" y="1775" />
+            </Array>
+            <mxPoint x="1145" y="1775" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-54" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="305" y="1840" as="geometry" />
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-55" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-48" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="T2GGL6Up0V2PT8jRDjN1-54" value="&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;&lt;font&gt;30. POST /method/messages.send(...)&lt;/font&gt;&lt;/span&gt;">
+          <mxGeometry relative="1" x="-0.0656" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="655" y="1845" />
+            </Array>
+            <mxPoint x="690" y="1845" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T2GGL6Up0V2PT8jRDjN1-57" edge="1" parent="1" source="T2GGL6Up0V2PT8jRDjN1-54" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GT79hvfCqutH43PENgLY-3" value="&lt;font&gt;&lt;font style=&quot;&quot;&gt;31.&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;font-family: sans-serif; text-align: start; white-space: pre; background-color: rgb(254, 254, 254);&quot;&gt;Просьба описать ситуацию текстовым сообщением&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" x="0.0595" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="170" y="1900" />
+            </Array>
+            <mxPoint x="293" y="1900" as="sourcePoint" />
+            <mxPoint x="35" y="1900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

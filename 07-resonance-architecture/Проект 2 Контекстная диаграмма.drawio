@@ -1,0 +1,1156 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36" pages="4">
+  <diagram name="Задание" id="nFJZVIvj6uR95CaRzMCp">
+    <mxGraphModel dx="1704" dy="1013" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ZcO92aAev03olQ1BHUFZ" name="Контекстная диаграмма">
+    <mxGraphModel dx="3773" dy="2921" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E7mdCWlnkAtLwWmJZTEY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;fontStyle=0" value="&lt;p style=&quot;margin: 0px; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;span style=&quot;background-color: transparent; font-size: 13.5px;&quot;&gt;&lt;font face=&quot;Arial&quot;&gt;На контекстной диаграмме видеоприложение «Резонанс» представлено как единая программная система без декомпозиции на внутренние контейнеры&lt;/font&gt;&lt;/span&gt;&lt;font face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 13.5px;&quot;&gt;&lt;span&gt;. Диаграмма показывает внешних участников и интеграции: пользователей, автора контента, модератора, администратора, платёжный сервис, рекламную платформу, сервис автоматической проверки контента, сервисы распознавания речи и машинного перевода, а также локальное хранилище устройства. Рекомендательная система не выделена отдельно, поскольку на контекстном уровне она является внутренней частью платформы; её детализация будет приведена на контейнерной и компонентной диаграммах.&lt;/span&gt;&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="140" width="560" x="-760" y="-920" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-15" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;strokeColor=default;fontSize=15;spacing=0;" value="Люди" vertex="1">
+          <mxGeometry height="200" width="560" x="-760" y="-560" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-55" parent="MwYrB35u2emnX0SHewc6-15" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="20" width="560" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-56" parent="MwYrB35u2emnX0SHewc6-55" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Участник" vertex="1">
+          <mxGeometry height="20" width="118" as="geometry">
+            <mxRectangle height="20" width="118" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-57" parent="MwYrB35u2emnX0SHewc6-55" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=center;" value="Роль" vertex="1">
+          <mxGeometry height="20" width="442" x="118" as="geometry">
+            <mxRectangle height="20" width="442" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-16" parent="MwYrB35u2emnX0SHewc6-15" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="40" width="560" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-17" parent="MwYrB35u2emnX0SHewc6-16" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Пользователь" vertex="1">
+          <mxGeometry height="40" width="118" as="geometry">
+            <mxRectangle height="40" width="118" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-18" parent="MwYrB35u2emnX0SHewc6-16" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=left;" value="&lt;div&gt;Смотрит видео, получает рекомендации и&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;рекламу, комментирует, делится контентом, оформляет подписки&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="442" x="118" as="geometry">
+            <mxRectangle height="40" width="442" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-20" parent="MwYrB35u2emnX0SHewc6-15" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="30" width="560" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-21" parent="MwYrB35u2emnX0SHewc6-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Автор контента" vertex="1">
+          <mxGeometry height="30" width="118" as="geometry">
+            <mxRectangle height="30" width="118" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-22" parent="MwYrB35u2emnX0SHewc6-20" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=left;" value="&lt;div&gt;Загружает видео, добавляет метаданные,&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;отслеживает модерацию&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="442" x="118" as="geometry">
+            <mxRectangle height="30" width="442" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-24" parent="MwYrB35u2emnX0SHewc6-15" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="40" width="560" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-25" parent="MwYrB35u2emnX0SHewc6-24" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Модератор" vertex="1">
+          <mxGeometry height="40" width="118" as="geometry">
+            <mxRectangle height="40" width="118" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-26" parent="MwYrB35u2emnX0SHewc6-24" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=left;" value="&lt;div&gt;Проверяет контент, обрабатывает жалобы,&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;принимает решения о публикации&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="442" x="118" as="geometry">
+            <mxRectangle height="40" width="442" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-29" parent="MwYrB35u2emnX0SHewc6-15" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="40" width="560" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-30" parent="MwYrB35u2emnX0SHewc6-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Администратор" vertex="1">
+          <mxGeometry height="40" width="118" as="geometry">
+            <mxRectangle height="40" width="118" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-31" parent="MwYrB35u2emnX0SHewc6-29" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=left;" value="&lt;div&gt;Управляет настройками, пользователями,&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;тарифами, рекламными правилами и аудит-журналом&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="442" x="118" as="geometry">
+            <mxRectangle height="40" width="442" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-33" parent="1" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;strokeColor=default;fontSize=15;spacing=0;" value="Внешние системы" vertex="1">
+          <mxGeometry height="240" width="560" x="-760" y="-320" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-52" parent="MwYrB35u2emnX0SHewc6-33" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="20" width="560" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-53" parent="MwYrB35u2emnX0SHewc6-52" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Система" vertex="1">
+          <mxGeometry height="20" width="207" as="geometry">
+            <mxRectangle height="20" width="207" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-54" parent="MwYrB35u2emnX0SHewc6-52" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=center;" value="Назначение" vertex="1">
+          <mxGeometry height="20" width="353" x="207" as="geometry">
+            <mxRectangle height="20" width="353" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-34" parent="MwYrB35u2emnX0SHewc6-33" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="30" width="560" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-35" parent="MwYrB35u2emnX0SHewc6-34" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Платёжный сервис" vertex="1">
+          <mxGeometry height="30" width="207" as="geometry">
+            <mxRectangle height="30" width="207" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-36" parent="MwYrB35u2emnX0SHewc6-34" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=left;" value="Обрабатывает оплату подписок и платных каналов" vertex="1">
+          <mxGeometry height="30" width="353" x="207" as="geometry">
+            <mxRectangle height="30" width="353" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-37" parent="MwYrB35u2emnX0SHewc6-33" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="40" width="560" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-38" parent="MwYrB35u2emnX0SHewc6-37" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Внешняя рекламная платформа (AdTech)" vertex="1">
+          <mxGeometry height="40" width="207" as="geometry">
+            <mxRectangle height="40" width="207" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-39" parent="MwYrB35u2emnX0SHewc6-37" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=left;" value="Подбирает рекламные блоки для показа" vertex="1">
+          <mxGeometry height="40" width="353" x="207" as="geometry">
+            <mxRectangle height="40" width="353" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-40" parent="MwYrB35u2emnX0SHewc6-33" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="40" width="560" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-41" parent="MwYrB35u2emnX0SHewc6-40" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Сервис автоматической проверки контента" vertex="1">
+          <mxGeometry height="40" width="207" as="geometry">
+            <mxRectangle height="40" width="207" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-42" parent="MwYrB35u2emnX0SHewc6-40" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=left;" value="Анализирует видео на запрещённый контент" vertex="1">
+          <mxGeometry height="40" width="353" x="207" as="geometry">
+            <mxRectangle height="40" width="353" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-43" parent="MwYrB35u2emnX0SHewc6-33" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="20" width="560" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-44" parent="MwYrB35u2emnX0SHewc6-43" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Сервис распознавания речи" vertex="1">
+          <mxGeometry height="20" width="207" as="geometry">
+            <mxRectangle height="20" width="207" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-45" parent="MwYrB35u2emnX0SHewc6-43" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=left;" value="Преобразует речь в видео в текст" vertex="1">
+          <mxGeometry height="20" width="353" x="207" as="geometry">
+            <mxRectangle height="20" width="353" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-49" parent="MwYrB35u2emnX0SHewc6-33" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="20" width="560" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-50" parent="MwYrB35u2emnX0SHewc6-49" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Сервис машинного перевода" vertex="1">
+          <mxGeometry height="20" width="207" as="geometry">
+            <mxRectangle height="20" width="207" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-51" parent="MwYrB35u2emnX0SHewc6-49" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=left;" value="Переводит распознанную речь" vertex="1">
+          <mxGeometry height="20" width="353" x="207" as="geometry">
+            <mxRectangle height="20" width="353" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-46" parent="MwYrB35u2emnX0SHewc6-33" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;top=0;left=0;bottom=0;right=0;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="40" width="560" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-47" parent="MwYrB35u2emnX0SHewc6-46" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;" value="Локальное хранилище устройства" vertex="1">
+          <mxGeometry height="40" width="207" as="geometry">
+            <mxRectangle height="40" width="207" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MwYrB35u2emnX0SHewc6-48" parent="MwYrB35u2emnX0SHewc6-46" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;fontSize=14;align=left;" value="Хранит видео для офлайн-просмотра" vertex="1">
+          <mxGeometry height="40" width="353" x="207" as="geometry">
+            <mxRectangle height="40" width="353" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Модератор" c4Type="Участник" c4Description="Проверяет контент, обрабатывает жалобы, принимает решения о публикации" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-63">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="180" width="200" x="240" y="-1000" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Администратор" c4Type="Участник" c4Description="Управляет настройками, пользователями, тарифами, рекламными правилами и аудит-журналом" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-64">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="180" width="200" x="-80" y="-1000" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Пользователь" c4Type="Участник" c4Description="Смотрит видео, получает рекомендации и рекламу, комментирует, делится контентом, оформляет подписки" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-65">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="180" width="200" x="920" y="-1002.5" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Автор контента" c4Type="Участник" c4Description="Загружает видео, добавляет метаданные, отслеживает модерацию" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-66">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="180" width="200" x="1250" y="-1000" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Платёжный сервис" c4Type="Внешняя система" c4Description="Обрабатывает оплату подписок и платных каналов" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-67">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="240" y="-241" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Внешняя рекламная платформа (AdTech)" c4Type="Внешняя система" c4Description="Подбирает рекламные блоки для показа" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-68">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="880" y="-241" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис автоматической проверки контента" c4Type="Внешняя система" c4Description="Анализирует видео на запрещённый контент" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-69">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="560" y="-241" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис распознавания речи" c4Type="Внешняя система" c4Description="Преобразует речь в видео в текст" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-70">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1200" y="-241" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис машинного перевода" c4Type="Внешняя система" c4Description="Переводит распознанную речь" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-71">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="-80" y="-241" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Локальное хранилище устройства" c4Type="Внешняя система" c4Description="Хранит защищённые копии разрешённых видео для офлайн-просмотра" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-72">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1520" y="-561" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Видеоприложение «Резонанс»" c4Type="Программная система" c4Description="Позволяет загружать, просматривать, комментировать и распространять видео; предоставляет персональные рекомендации, показ рекламы, подписки, офлайн-доступ и AI-перевод." label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-73">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="560" y="-561" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Просмотр, комментарии,&#xa;подписки, &#xa;рекомендации, реклама" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-103">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-65" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-73">
+            <mxGeometry relative="1" width="240" x="-0.1737" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="740" y="-867.5" />
+                <mxPoint x="740" y="-640" />
+                <mxPoint x="680" y="-640" />
+              </Array>
+              <mxPoint x="730" y="-660" as="sourcePoint" />
+              <mxPoint x="970" y="-660" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Видео, рекомендации,&#xa;реклама, уведомления" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-105">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-73" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-65">
+            <mxGeometry relative="1" width="240" x="0.7471" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="740" y="-620" />
+                <mxPoint x="970" y="-620" />
+              </Array>
+              <mxPoint x="670" y="-670" as="sourcePoint" />
+              <mxPoint x="910" y="-670" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Загрузка видео&#xa;и метаданных" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-107">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-66" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-73">
+            <mxGeometry relative="1" width="240" x="-0.7313" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1200" y="-865" />
+                <mxPoint x="1200" y="-531" />
+              </Array>
+              <mxPoint x="960" y="-860" as="sourcePoint" />
+              <mxPoint x="940" y="-365" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Статус модерации,&#xa;уведомления" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-108">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-73" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-66">
+            <mxGeometry relative="1" width="240" x="0.8545" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="800" y="-500" />
+                <mxPoint x="1300" y="-500" />
+              </Array>
+              <mxPoint x="1140" y="-245" as="sourcePoint" />
+              <mxPoint x="1120" y="-740" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Модерация,&#xa;обработка жалоб" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-109">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-63" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-73">
+            <mxGeometry relative="1" width="240" x="-0.179" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="620" y="-865" />
+                <mxPoint x="620" y="-640" />
+                <mxPoint x="680" y="-640" />
+              </Array>
+              <mxPoint x="339" y="-747.5" as="sourcePoint" />
+              <mxPoint x="319" y="-252.5" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Очередь модерации,&#xa;жалобы" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-110">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-73" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-63">
+            <mxGeometry relative="1" width="240" x="0.7538" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="620" y="-620" />
+                <mxPoint x="390" y="-620" />
+              </Array>
+              <mxPoint x="20" y="-195" as="sourcePoint" />
+              <mxPoint y="-690" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Управление настройками,&#xa;тарифами, рекламой" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-111">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-64" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-73">
+            <mxGeometry relative="1" width="240" x="-0.7085" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="180" y="-865" />
+                <mxPoint x="180" y="-531" />
+              </Array>
+              <mxPoint x="160" y="-780" as="sourcePoint" />
+              <mxPoint x="280" y="-285" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Настройки, статистика,&#xa;аудит" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-112">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-73" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-64">
+            <mxGeometry relative="1" width="240" x="0.8532" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="560" y="-500" />
+                <mxPoint x="70" y="-500" />
+              </Array>
+              <mxPoint x="210" y="-130" as="sourcePoint" />
+              <mxPoint x="40" y="-610" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Оплата подписки" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-113">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-73" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;startArrow=blockThin;startFill=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-67">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="380" y="-351" as="sourcePoint" />
+              <mxPoint x="620" y="-351" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Запрос и получение&#xa;рекламного блока" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-114">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-73" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;startArrow=blockThin;startFill=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-68">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <mxPoint x="800" y="-381" as="sourcePoint" />
+              <mxPoint x="800" y="-261" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Защищённая копия видео" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-115">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-73" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;startArrow=none;startFill=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-72">
+            <mxGeometry relative="1" width="240" as="geometry">
+              <Array as="points">
+                <mxPoint x="1320" y="-471" />
+              </Array>
+              <mxPoint x="1030" y="-431" as="sourcePoint" />
+              <mxPoint x="1150" y="-271" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Субтитры или&#xa;аудиодорожка" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-116">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-71" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-73">
+            <mxGeometry relative="1" width="240" x="-0.8118" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-160" y="-471" as="sourcePoint" />
+              <mxPoint x="290" y="-421" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Текст для перевода" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-117">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-73" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-71">
+            <mxGeometry relative="1" width="240" x="0.75" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="100.02999999999997" y="-441" />
+              </Array>
+              <mxPoint x="380" y="-81" as="sourcePoint" />
+              <mxPoint x="-110" y="-561" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Распознанный текст" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-118">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-70" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-73">
+            <mxGeometry relative="1" width="240" x="-0.4736" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1160.03" y="-181" />
+                <mxPoint x="1160.03" y="-400.93" />
+                <mxPoint x="740.03" y="-400.93" />
+              </Array>
+              <mxPoint x="1010" y="299" as="sourcePoint" />
+              <mxPoint x="1550" y="109" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Аудиодорожка видео" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-119">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-73" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-70">
+            <mxGeometry relative="1" width="240" x="0.7681" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="800.03" y="-450.93" />
+                <mxPoint x="1260.03" y="-450.93" />
+              </Array>
+              <mxPoint x="1240" y="19" as="sourcePoint" />
+              <mxPoint x="760" y="179" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Результат анализа" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-120">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-69" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-73">
+            <mxGeometry relative="1" width="240" x="-0.6164" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="620.03" y="-321" />
+                <mxPoint x="680.03" y="-321" />
+              </Array>
+              <mxPoint x="1410" y="69" as="sourcePoint" />
+              <mxPoint x="670" y="-151" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Видео или кадры&#xa;для проверки" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-121">
+          <mxCell edge="1" parent="1" source="MwYrB35u2emnX0SHewc6-73" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="MwYrB35u2emnX0SHewc6-69">
+            <mxGeometry relative="1" width="240" x="0.6154" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="700.03" y="-441" />
+                <mxPoint x="700.03" y="-321" />
+                <mxPoint x="740.03" y="-321" />
+              </Array>
+              <mxPoint x="990" y="-1" as="sourcePoint" />
+              <mxPoint x="1730" y="189" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="MwYrB35u2emnX0SHewc6-123" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=360;height=100;fillColor=none;strokeColor=#6c8ebf;gradientColor=none;swimlaneFillColor=none;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;span style=&quot;color: rgb(51, 51, 51); font-family: &amp;quot;Trebuchet MS&amp;quot;, Verdana, Arial, sans-serif; font-size: 36px;&quot;&gt;Контекстная диаграмма системы&lt;/span&gt;" vertex="1">
+          <mxGeometry height="1040" width="1960" x="-160" y="-1120" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="«Резонанс»" c4Type="SystemScopeBoundary" c4Application="Компания" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="MwYrB35u2emnX0SHewc6-125">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=light-dark(#0000FF,#CCCCCC);fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="210" width="360" x="500" y="-591" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="5eD_hIwJ9zfpUvIj0WBb" name="Контейнерная диаграмма">
+    <mxGraphModel dx="4600" dy="4090" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VHU5GD1Ibr2y42hWdbkM-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;b&gt;Заметка для ревьюера&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;Текст заметки&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="250" x="-1520" y="-1810" as="geometry" />
+        </mxCell>
+        <mxCell id="VHU5GD1Ibr2y42hWdbkM-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;b&gt;Заметка для ревьюера&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;Текст заметки&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="250" x="-1500" y="-1790" as="geometry" />
+        </mxCell>
+        <mxCell id="VHU5GD1Ibr2y42hWdbkM-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;b&gt;Заметка для ревьюера&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;Текст заметки&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0px; font-width: normal; font-size: 13.5px; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="250" x="-1480" y="-1770" as="geometry" />
+        </mxCell>
+        <mxCell id="VHU5GD1Ibr2y42hWdbkM-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="&lt;p style=&quot;margin: 0px; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;font face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 13.5px;&quot;&gt;На контейнерной диаграмме видеоприложение «Резонанс» декомпозировано на пользовательское и административное веб-приложения на React, основной backend API и сервис модерации на Node.js, рекомендательную систему на Python/FastAPI с TensorFlow, сервис рекламных решений, RabbitMQ, PostgreSQL, хранилище признаков и Cloudflare R2. Внешние системы расположены за границей приложения. Рекомендательная система получает события поведения через RabbitMQ, а Cron независимо запускает периодическое переобучение ML-модели. Сервис рекламных решений синхронно обращается к внешней AdTech-платформе, поскольку рекламный блок требуется в момент запуска видео.&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="160" width="480" x="-1520" y="-2010" as="geometry" />
+        </mxCell>
+        <mxCell id="fh-B5ByHhL-PgO1ybig_-29" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=360;height=100;fillColor=none;strokeColor=#6c8ebf;gradientColor=none;swimlaneFillColor=none;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;span style=&quot;color: rgb(51, 51, 51); font-family: &amp;quot;Trebuchet MS&amp;quot;, Verdana, Arial, sans-serif; font-size: 36px;&quot;&gt;Диаграмма контейнера&lt;/span&gt;" vertex="1">
+          <mxGeometry height="2490" width="4487" x="-1000" y="-2210" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="«Резонанс»" c4Type="SystemScopeBoundary" c4Application="Видеоприложение" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-88">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=light-dark(#0000FF,#CCCCCC);fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=1;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=1;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;resizable=1;deletable=1;locked=0;" vertex="1">
+            <mxGeometry height="1760" width="3160" x="-320" y="-1570" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Административное веб-приложение" c4Type="Контейнер: React" c4Description="Интерфейс модератора и администратора: модерация, обработка жалоб, управление пользователями, тарифами, рекламными правилами и статистикой" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-152">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="-160" y="-1410" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Веб-приложение для пользователей" c4Type="Контейнер: React" c4Description="Пользовательский интерфейс: регистрация, просмотр видео, комментарии, рекомендации, реклама, подписки, офлайн-доступ и AI-перевод" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-153">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="760" y="-1410" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Администратор" c4Type="Участник" c4Description="Управляет настройками, пользователями, тарифами, рекламными правилами и аудит-журналом" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-154">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="180" width="200" x="-600" y="-2130" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Управляет пользователями, тарифами&#xa;и рекламными правилами&#xa;HTTPS" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-155">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-154" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-152">
+            <mxGeometry relative="1" width="240" x="-0.6229" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="-360" y="-1995" />
+                <mxPoint x="-360" y="-1380" />
+              </Array>
+              <mxPoint x="-380" y="-1920" as="sourcePoint" />
+              <mxPoint x="20" y="-1671" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Показывает настройки, &#xa;статистику, рекламную выручку&#xa;и журнал аудита&#xa;HTTPS" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-156">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-152" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-154">
+            <mxGeometry relative="1" width="240" x="0.6889" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="20" y="-1641" as="sourcePoint" />
+              <mxPoint x="-500" y="-1750" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Модератор" c4Type="Участник" c4Description="Проверяет контент, обрабатывает жалобы, принимает решения о публикации" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-160">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="180" width="200" x="-140" y="-2130" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Выполняет модерацию,&#xa;обрабатывает жалобы&#xa;HTTPS" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-161">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-160" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-152">
+            <mxGeometry relative="1" width="240" x="-0.179" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-141" y="-1887.5" as="sourcePoint" />
+              <mxPoint x="200" y="-1701" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Показывает очередь модерации,&#xa;жалобы и результаты&#xa;автоматической проверки&#xa;HTTPS" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-162">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-152" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-160">
+            <mxGeometry relative="1" width="240" x="0.7038" y="-1" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="140" y="-1701" as="sourcePoint" />
+              <mxPoint x="-480" y="-1830" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Пользователь" c4Type="Участник" c4Description="Смотрит видео, получает рекомендации и рекламу, комментирует, делится контентом, оформляет подписки" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-163">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="180" width="200" x="780" y="-2130" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Автор контента" c4Type="Участник" c4Description="Загружает видео, добавляет метаданные, отслеживает модерацию" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-164">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="180" width="200" x="1280" y="-2130" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Просматривает видео, &#xa;комментирует,&#xa;оформляет подписки, &#xa;получает рекомендации&#xa;и рекламу&#xa;HTTPS" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-165">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-163" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-153">
+            <mxGeometry relative="1" width="240" x="-0.1737" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1080" y="-1787.5" as="sourcePoint" />
+              <mxPoint x="1030" y="-1688.5" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Показывает видео, рекомендации,&#xa;рекламу и уведомления&#xa;HTTPS" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-166">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-153" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-163">
+            <mxGeometry relative="1" width="240" x="0.6728" y="2" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1090" y="-1688.5" as="sourcePoint" />
+              <mxPoint x="1260" y="-1797.5" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Загружает видео и метаданные,&#xa;управляет контентом&#xa;HTTPS" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-167">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-164" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-153">
+            <mxGeometry relative="1" width="240" x="-0.6313" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1280" y="-1992.5" />
+                <mxPoint x="1240" y="-1992.5" />
+                <mxPoint x="1240" y="-1380" />
+              </Array>
+              <mxPoint x="1310" y="-1987.5" as="sourcePoint" />
+              <mxPoint x="1150" y="-1658.5" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Показывает статус модерации&#xa;и уведомления&#xa;HTTPS" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-168">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-153" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;edgeStyle=orthogonalEdgeStyle;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-164">
+            <mxGeometry relative="1" width="240" x="0.6674" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1380" y="-1350" />
+              </Array>
+              <mxPoint x="1150" y="-1628.5" as="sourcePoint" />
+              <mxPoint x="1470" y="-1867.5" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Локальное хранилище устройства" c4Type="Внешняя система" c4Description="Хранит защищённые копии разрешённых видео для офлайн-просмотра" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-169">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1600" y="-1770" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Сохраняет разрешённое видео&#xa;для офлайн-просмотра" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-170">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-153" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;startArrow=none;startFill=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="fh-B5ByHhL-PgO1ybig_-169">
+            <mxGeometry relative="1" width="240" x="0.8857" as="geometry">
+              <mxPoint y="1" as="offset" />
+              <Array as="points">
+                <mxPoint x="1720" y="-1320" />
+              </Array>
+              <mxPoint x="1660" y="-1550" as="sourcePoint" />
+              <mxPoint x="2010" y="-1350" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Основной backend API" c4Type="Контейнер: Node.js" c4Description="API для пользовательского веб-приложения и админки: регистрация, публикация видео, комментарии, подписки, права доступа, поиск и уведомления" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-171">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="310" y="-605" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Вызывает административный API&#xa;HTTPS / JSON" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-172">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-152" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-171">
+            <mxGeometry relative="1" width="240" x="-0.6229" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-160" y="-1290" as="sourcePoint" />
+              <mxPoint x="80" y="-675" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Проверяет право офлайн-доступа и выдаёт&#xa;защищённую копию видео&#xa;HTTPS / JSON" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-173">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-153">
+            <mxGeometry relative="1" width="240" x="0.5556" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1010" y="-1110" as="sourcePoint" />
+              <mxPoint x="1150" y="-730" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Вызывает API приложения&#xa;HTTPS / JSON" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-174">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-153" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-171">
+            <mxGeometry relative="1" width="240" x="-0.4921" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="490.0300000000002" y="-1320" />
+              </Array>
+              <mxPoint x="660" y="-710" as="sourcePoint" />
+              <mxPoint x="940" y="-1060" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Облачное хранилище видео" c4Type="Контейнер" c4Technology="Cloudflare R2" c4Description="Хранит исходные и обработанные видеофайлы и обеспечивает потоковую доставку" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-175">
+          <mxCell parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="2509" y="-1180" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Воспроизводит видеопоток&#xa;HTTPS" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-176">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-153" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="fh-B5ByHhL-PgO1ybig_-175">
+            <mxGeometry relative="1" width="240" x="0.5556" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1280" y="-1110" as="sourcePoint" />
+              <mxPoint x="1170" y="-860" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Загружает и получает исходные&#xa;и обработанные видеофайлы&#xa;S3 API / HTTPS" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-177">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-175">
+            <mxGeometry relative="1" width="240" x="0.5556" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="550" y="-1150" />
+              </Array>
+              <mxPoint x="870" y="-590" as="sourcePoint" />
+              <mxPoint x="1150" y="-1000" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис модерации" c4Type="Контейнер: Node.js" c4Description="Организует автоматическую и ручную модерацию, передаёт видео или кадры во внешний сервис проверки и сохраняет решения" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-178">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1399" y="-10" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис рекламных решений&#xa;AdDecisioning" c4Type="Контейнер: Node.js" c4Description="Получает контекст пользователя и видео, применяет правила показа и запрашивает рекламный блок у внешней AdTech-платформы" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-179">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1399" y="-290" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Рекомендательная система" c4Type="Контейнер: Python, FastAPI, TensorFlow" c4Description="Формирует персональную ленту рекомендаций на основе поведения пользователей, признаков и метаданных видео" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-180">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1399" y="-690" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Передаёт видео на модерацию&#xa;HTTP / JSON" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-181">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-178">
+            <mxGeometry relative="1" width="240" x="0.75" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="360" y="35.02999999999997" />
+              </Array>
+              <mxPoint x="210" y="-485" as="sourcePoint" />
+              <mxPoint x="1330" y="-485" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис автоматической проверки контента" c4Type="Внешняя система" c4Description="Анализирует видео на запрещённый контент" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-182">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="3120" y="-10" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Возвращает результат&#xa;проверки контента&#xa;HTTPS / API" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-183">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-182" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-178">
+            <mxGeometry relative="1" width="240" x="-0.8109" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1159" y="495" as="sourcePoint" />
+              <mxPoint x="429" y="-15" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Передаёт видео или кадры&#xa;для анализа&#xa;HTTPS / API" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-184">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-178" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-182">
+            <mxGeometry relative="1" width="240" x="0.7974" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="429" y="-15" as="sourcePoint" />
+              <mxPoint x="1479" y="615" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Внешняя рекламная платформа (AdTech)" c4Type="Внешняя система" c4Description="Подбирает рекламные блоки для показа" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-185">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="3120" y="-290" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Возвращает идентификатор или данные&#xa;рекламного блока&#xa;HTTPS / API" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-187">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-185" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-179">
+            <mxGeometry relative="1" width="240" x="-0.7974" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="839" y="255" as="sourcePoint" />
+              <mxPoint x="839" y="-115" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Description="Передаёт идентификаторы пользователя,&#xa;видео и контекст показа&#xa;HTTPS / API" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-188">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-179" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-185">
+            <mxGeometry relative="1" width="240" x="0.7839" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="959" y="-115" as="sourcePoint" />
+              <mxPoint x="959" y="255" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Хранилище признаков&#xa;" c4Type="Контейнер" c4Technology="PostgreSQL" c4Description="Хранит агрегированные признаки пользовательского поведения для рекомендаций." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-189">
+          <mxCell parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="2509" y="-785" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Читает и обновляет агрегированные&#xa;признаки пользователей&#xa;SQL" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-190">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-180" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="fh-B5ByHhL-PgO1ybig_-189">
+            <mxGeometry relative="1" width="240" x="0.5556" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1619" y="-724.97" />
+              </Array>
+              <mxPoint x="1989" y="-215" as="sourcePoint" />
+              <mxPoint x="2829" y="135" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Основная база данных" c4Type="Контейнер" c4Technology="PostgreSQL" c4Description="Хранит пользователей, каналы, метаданные видео, комментарии, подписки, права доступа, статусы модерации и настройки" label="&lt;font style=&quot;font-size: 12px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-191">
+          <mxCell parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="2509" y="-545" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Обновляет статус видео и сохраняет&#xa;решение модерации&#xa;SQL" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-192">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-178" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;" target="fh-B5ByHhL-PgO1ybig_-191">
+            <mxGeometry relative="1" width="240" x="0.5556" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1789" y="-10" />
+                <mxPoint x="1789" y="-455" />
+              </Array>
+              <mxPoint x="1869" y="-115" as="sourcePoint" />
+              <mxPoint x="2289" y="245" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Клиентские приложения" c4Type="SystemScopeBoundary" c4Application="" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-194">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=light-dark(#0000FF,#CCCCCC);fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=1;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=1;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;resizable=1;deletable=1;locked=0;" vertex="1">
+            <mxGeometry height="200" width="1240" x="-200" y="-1450" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Прикладные сервисы" c4Type="SystemScopeBoundary" c4Application="" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-195">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=light-dark(#0000FF,#CCCCCC);fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=1;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=1;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;resizable=1;deletable=1;locked=0;" vertex="1">
+            <mxGeometry height="880" width="640" x="1039" y="-730" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Читает рекламные правила, пользовательский&#xa;и видеоконтекст; сохраняет статистику показов&#xa;SQL" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-197">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-179" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="fh-B5ByHhL-PgO1ybig_-191">
+            <mxGeometry relative="1" width="240" x="0.0619" y="-5" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1579" y="-485" />
+              </Array>
+              <mxPoint x="1169" y="-315" as="sourcePoint" />
+              <mxPoint x="2349" y="-535" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Получает метаданные видео и данные&#xa;для формирования рекомендаций&#xa;SQL" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-199">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-180" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="fh-B5ByHhL-PgO1ybig_-191">
+            <mxGeometry relative="1" width="240" x="-0.2064" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1619" y="-585" />
+                <mxPoint x="2629" y="-585" />
+              </Array>
+              <mxPoint x="1649" y="-375" as="sourcePoint" />
+              <mxPoint x="1929" y="-535" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Читает и записывает пользователей, метаданные видео,&#xa;комментарии, права и подписки&#xa;SQL" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-201">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;" target="fh-B5ByHhL-PgO1ybig_-191">
+            <mxGeometry relative="1" width="240" x="-0.3367" y="-5" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="900" y="-285" as="sourcePoint" />
+              <mxPoint x="2080" y="-505" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Данные и инфраструктура" c4Type="SystemScopeBoundary" c4Application="" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-203">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=light-dark(#0000FF,#CCCCCC);fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=1;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=1;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;resizable=1;deletable=1;locked=0;" vertex="1">
+            <mxGeometry height="880" width="960" x="1839" y="-1250" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Запрашивает рекламный блок&#xa;HTTP / JSON" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-205">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-179">
+            <mxGeometry relative="1" width="240" x="0.6696" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="610" y="-655" as="sourcePoint" />
+              <mxPoint x="610" y="-255" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Возвращает подходящий рекламный блок&#xa;HTTP / JSON" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-206">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-179" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-171">
+            <mxGeometry relative="1" width="240" x="-0.7" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="430.0300000000002" y="-215" />
+              </Array>
+              <mxPoint x="680" y="-565" as="sourcePoint" />
+              <mxPoint x="750" y="-635" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Возвращает список рекомендованных видео&#xa;HTTP / JSON" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-207">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-180" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-171">
+            <mxGeometry relative="1" width="240" x="-0.5814" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1400" y="-545" />
+              </Array>
+              <mxPoint x="1400" y="-65" as="sourcePoint" />
+              <mxPoint x="1040" y="-525" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Запрашивает персональную ленту&#xa;HTTP / JSON" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-208">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-180">
+            <mxGeometry relative="1" width="240" x="-0.7" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="550" y="-630" />
+              </Array>
+              <mxPoint x="1570" y="105" as="sourcePoint" />
+              <mxPoint x="550" y="-385" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Планировщик переобучения модели" c4Type="Контейнер: Cron" c4Description="По расписанию запускает переобучение ML-модели на новых данных" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-209">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="2279" y="-930" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Очередь сообщений" c4Type="Контейнер:RabbitMQ" c4Description="Асинхронно передаёт события просмотров, лайков и других действий пользователей." label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-210">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1879" y="-1050" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Запускает периодическое&#xa;переобучение ML-модели" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-211">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-209" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="fh-B5ByHhL-PgO1ybig_-180">
+            <mxGeometry relative="1" width="240" x="-0.2953" y="-5" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1459" y="-915" as="sourcePoint" />
+              <mxPoint x="2199" y="-915" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Публикует события просмотров, лайков&#xa;и иных действий&#xa;AMQP" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-212">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-210">
+            <mxGeometry relative="1" width="240" x="0.5556" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="780" y="-665" as="sourcePoint" />
+              <mxPoint x="2080" y="-705" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Платёжный сервис" c4Type="Внешняя система" c4Description="Обрабатывает оплату подписок и платных каналов" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-214">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="-920" y="-605" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис распознавания речи" c4Type="Внешняя система" c4Description="Преобразует речь в видео в текст" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-215">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="-920" y="-290" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис машинного перевода" c4Type="Внешняя система" c4Description="Переводит распознанную речь" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-216">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="-920" y="-930" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Передаёт текст для перевода&#xa;HTTPS / API" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-217">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-216">
+            <mxGeometry relative="1" width="240" x="0.6016" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-620" y="-750" as="sourcePoint" />
+              <mxPoint x="-330" y="25" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Возвращает переведённые субтитры&#xa;или аудиодорожку&#xa;HTTPS / API" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-218">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-216" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-171">
+            <mxGeometry relative="1" width="240" x="-0.7567" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="80.0300000000002" y="-900" />
+                <mxPoint x="80.0300000000002" y="-574.97" />
+              </Array>
+              <mxPoint x="-270" y="25" as="sourcePoint" />
+              <mxPoint x="60" y="-750" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Инициирует оплату подписки&#xa;и получает её статус&#xa;HTTPS / API" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-219">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="fh-B5ByHhL-PgO1ybig_-214">
+            <mxGeometry relative="1" width="240" x="0.7451" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="400" y="-45" as="sourcePoint" />
+              <mxPoint x="-590" y="-310" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Передаёт аудиодорожку видео&#xa;HTTPS / API" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-221">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-171" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;" target="fh-B5ByHhL-PgO1ybig_-215">
+            <mxGeometry relative="1" width="240" x="0.6016" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="80" y="-515" />
+                <mxPoint x="80" y="-200" />
+              </Array>
+              <mxPoint x="120" y="-370" as="sourcePoint" />
+              <mxPoint x="-580" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Возвращает распознанный текст&#xa;HTTPS / API" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-222">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-215" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;" target="fh-B5ByHhL-PgO1ybig_-171">
+            <mxGeometry relative="1" width="240" x="-0.7567" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="-580" y="-60" as="sourcePoint" />
+              <mxPoint x="410" y="265" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Передаёт события пользовательского поведения&#xa;AMQP" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="fh-B5ByHhL-PgO1ybig_-223">
+          <mxCell edge="1" parent="1" source="fh-B5ByHhL-PgO1ybig_-210" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;" target="fh-B5ByHhL-PgO1ybig_-180">
+            <mxGeometry relative="1" width="240" x="-0.3942" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1870" y="-900" as="sourcePoint" />
+              <mxPoint x="1110" y="-720" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="aGD1KpimzPVl3DbH5yxu" name="Диаграмма компонентов">
+    <mxGraphModel dx="2209" dy="1314" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LeIpk6l0zFoNj6bWzDOw-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="&lt;p style=&quot;margin: 0px; line-height: normal; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal;&quot; class=&quot;p1&quot;&gt;&lt;font face=&quot;Arial&quot;&gt;&lt;span style=&quot;font-size: 13.5px;&quot;&gt;На диаграмме компонентов контейнер «Рекомендательная система» декомпозирован на API рекомендаций, ML-модель, процессор событий и задачу переобучения модели. API рекомендаций синхронно обслуживает запросы основного backend API. Процессор событий асинхронно получает данные поведения пользователей из RabbitMQ и обновляет хранилище признаков. Задача переобучения запускается Cron по расписанию, использует признаки пользователей, историю взаимодействий и метаданные видео, после чего обновляет ML-модель. Хранилище признаков, основная база данных, RabbitMQ, Cron и основной backend API показаны внешними по отношению к контейнеру рекомендательной системы, поскольку они являются самостоятельными контейнерами на предыдущем уровне C4.&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="200" width="480" x="40" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Mhg1XDUdYnpozaP7eRnJ-1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=510;height=140;fillColor=none;strokeColor=#6c8ebf;gradientColor=none;swimlaneFillColor=none;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="&lt;div&gt;&lt;font color=&quot;#333333&quot; face=&quot;Trebuchet MS, Verdana, Arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 36px;&quot;&gt;Рекомендательная система&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#333333&quot; face=&quot;Trebuchet MS, Verdana, Arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 36px;&quot;&gt;[Контейнер: Python, FastAPI,&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#333333&quot; face=&quot;Trebuchet MS, Verdana, Arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 36px;&quot;&gt;TensorFlow]&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="840" width="1510" x="600" y="600" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Основная база данных" c4Type="Внешний контейнер" c4Technology="PostgreSQL" c4Description="Хранит метаданные видео и историю взаимодействий" label="&lt;font style=&quot;font-size: 12px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="vPLzXmEypfNDCIlDTJ8K-26">
+          <mxCell parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1830" y="1521" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Хранилище признаков&#xa;" c4Type="Внешний контейнер" c4Technology="PostgreSQL" c4Description="Хранит агрегированные признаки пользовательского поведения для рекомендаций." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="vPLzXmEypfNDCIlDTJ8K-50">
+          <mxCell parent="1" style="shape=cylinder3;size=15;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.5,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];resizable=1;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1030" y="1521" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Планировщик переобучения модели" c4Type="Внешний контейнер: Cron" c4Description="По расписанию запускает переобучение ML-модели на новых данных" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="vPLzXmEypfNDCIlDTJ8K-51">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=light-dark(#8C8496,#7E7787);fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1830" y="360" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Очередь сообщений" c4Type="Внешний контейнер:RabbitMQ" c4Description="Передаёт события поведения пользователей" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="vPLzXmEypfNDCIlDTJ8K-52">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=light-dark(#8C8496,#7E7787);fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1030" y="360" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Основной backend API" c4Type="Контейнер: Node.js" c4Description="API для пользовательского веб-приложения и админки: регистрация, публикация видео, комментарии, подписки, права доступа, поиск и уведомления" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-2">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=light-dark(#8C8496,#7E7787);fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1430" y="360" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="API рекомендаций" c4Type="Компонент: Python, FastAPI" c4Description="Принимает запросы на рекомендации от основного backend API и возвращает персональную ленту видео" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-3">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1430" y="1280" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="ML-модель рекомендаций" c4Type="Компонент: Python, TensorFlow" c4Description="На основе признаков пользователя и метаданных видео ранжирует кандидатов и формирует рекомендации" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-4">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1630" y="960" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Задача переобучения модели" c4Type="Компонент: Python, TensorFlow" c4Description="По расписанию получает данные для обучения, переобучает модель и публикует новую версию ML-модели" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-5">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1630" y="640" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Процессор событий" c4Type="Компонент: Python, Celery" c4Description="Получает события просмотров, лайков и других действий из RabbitMQ, агрегирует их и обновляет признаки пользователей" label="&lt;font style=&quot;font-size: 13px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-6">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="1230" y="640" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Передаёт события поведения&#xa;AMQP" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-8">
+          <mxCell edge="1" parent="1" source="vPLzXmEypfNDCIlDTJ8K-52" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="Wkso4qZlwDSkU9qNCMJ1-6">
+            <mxGeometry relative="1" width="240" x="-0.2953" y="-5" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1930" y="580" as="sourcePoint" />
+              <mxPoint x="1170" y="760" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Запускает по расписанию" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-9">
+          <mxCell edge="1" parent="1" source="vPLzXmEypfNDCIlDTJ8K-51" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="Wkso4qZlwDSkU9qNCMJ1-5">
+            <mxGeometry relative="1" width="240" x="-0.2953" y="-5" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="2070" y="630.06" as="sourcePoint" />
+              <mxPoint x="2210" y="790.06" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Возвращает рекомендованные видео&#xa;HTTP / JSON" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-10">
+          <mxCell edge="1" parent="1" source="Wkso4qZlwDSkU9qNCMJ1-3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="Wkso4qZlwDSkU9qNCMJ1-2">
+            <mxGeometry relative="1" width="240" x="0.85" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1330" y="1160" as="sourcePoint" />
+              <mxPoint x="1490" y="1270" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Запрашивает персональную ленту&#xa;HTTP / JSON" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-11">
+          <mxCell edge="1" parent="1" source="Wkso4qZlwDSkU9qNCMJ1-2" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="Wkso4qZlwDSkU9qNCMJ1-3">
+            <mxGeometry relative="1" width="240" x="-0.75" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="2640" y="1080" as="sourcePoint" />
+              <mxPoint x="2110" y="1460" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Передаёт идентификатор&#xa;пользователя&#xa;и контекст запроса" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-14">
+          <mxCell edge="1" parent="1" source="Wkso4qZlwDSkU9qNCMJ1-3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="Wkso4qZlwDSkU9qNCMJ1-4">
+            <mxGeometry relative="1" width="240" x="0.0401" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="2200" y="710" as="sourcePoint" />
+              <mxPoint x="2200" y="1510" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Возвращает ранжированный&#xa;список идентификаторов видео" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-15">
+          <mxCell edge="1" parent="1" source="Wkso4qZlwDSkU9qNCMJ1-4" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="Wkso4qZlwDSkU9qNCMJ1-3">
+            <mxGeometry relative="1" width="240" x="-0.1" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="2000" y="1330" as="sourcePoint" />
+              <mxPoint x="2020" y="1100" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Переобучает и публикует&#xa;новую версию модели" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-16">
+          <mxCell edge="1" parent="1" source="Wkso4qZlwDSkU9qNCMJ1-5" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="Wkso4qZlwDSkU9qNCMJ1-4">
+            <mxGeometry relative="1" width="240" x="0.5" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1810" y="950" />
+                <mxPoint x="1810" y="950" />
+              </Array>
+              <mxPoint x="1070.0000000000005" y="789.9999999999998" as="sourcePoint" />
+              <mxPoint x="1050.0000000000005" y="1370" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Получает метаданные видео&#xa;SQL" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-17">
+          <mxCell edge="1" parent="1" source="Wkso4qZlwDSkU9qNCMJ1-3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="vPLzXmEypfNDCIlDTJ8K-26">
+            <mxGeometry relative="1" width="240" x="0.551" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="2320" y="1530" as="sourcePoint" />
+              <mxPoint x="2180" y="1790" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Получает историю взаимодействий&#xa;и метаданные видео&#xa;SQL" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-18">
+          <mxCell edge="1" parent="1" source="Wkso4qZlwDSkU9qNCMJ1-5" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="vPLzXmEypfNDCIlDTJ8K-26">
+            <mxGeometry relative="1" width="240" x="-0.7374" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="2290" y="860" as="sourcePoint" />
+              <mxPoint x="2270" y="1440" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Читает признаки пользователя&#xa;SQL" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-19">
+          <mxCell edge="1" parent="1" source="Wkso4qZlwDSkU9qNCMJ1-3" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="vPLzXmEypfNDCIlDTJ8K-50">
+            <mxGeometry relative="1" width="240" x="0.551" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="590" y="1130" as="sourcePoint" />
+              <mxPoint x="810" y="1400" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Обновляет агрегированные признаки&#xa;SQL" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-21">
+          <mxCell edge="1" parent="1" source="Wkso4qZlwDSkU9qNCMJ1-6" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="vPLzXmEypfNDCIlDTJ8K-50">
+            <mxGeometry relative="1" width="240" x="0.8824" as="geometry">
+              <mxPoint as="offset" />
+              <mxPoint x="1100" y="910" as="sourcePoint" />
+              <mxPoint x="880" y="1180" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="HTTPS" c4Description="Читает признаки для обучения&#xa;SQL" label="&lt;div style=&quot;text-align: left&quot;&gt;&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;" id="Wkso4qZlwDSkU9qNCMJ1-23">
+          <mxCell edge="1" parent="1" source="Wkso4qZlwDSkU9qNCMJ1-5" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;strokeWidth=1;endFill=1;strokeColor=#828282;elbow=vertical;metaEdit=1;endSize=14;startSize=14;jumpStyle=arc;jumpSize=16;rounded=0;align=center;verticalAlign=middle;fontFamily=Helvetica;labelBackgroundColor=default;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=0.777;entryY=0.043;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;edgeStyle=orthogonalEdgeStyle;" target="vPLzXmEypfNDCIlDTJ8K-50">
+            <mxGeometry relative="1" width="240" x="-0.2668" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1750" y="880.06" />
+                <mxPoint x="1216.4699999999998" y="880.06" />
+              </Array>
+              <mxPoint x="1670" y="870" as="sourcePoint" />
+              <mxPoint x="1650" y="1450" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
